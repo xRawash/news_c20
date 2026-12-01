@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:news/main_layout/main_screen.dart';
+import 'package:news/features/main_layout/presentation/pages/main_screen.dart';
 
 class RoutesManager {
   static const String mainLayout = '/mainLayout';
