@@ -7,6 +7,7 @@ class ConfigProvider extends ChangeNotifier {
   bool get isDark => currentTheme == ThemeMode.dark;
   bool get isEnglish => currentLang == 'English';
   void changeTheme(ThemeMode newTheme){
+    if (currentTheme == newTheme) return;
     currentTheme = newTheme;
     PrefsManager.saveCurrentTheme(currentTheme);
     notifyListeners();
